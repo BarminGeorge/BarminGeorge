@@ -1,13 +1,3 @@
-<div align="center">
-  <img src="assets/banner.svg" alt="Георгий Бармин, Backend .NET/C# Developer" width="100%">
-</div>
-
-## Контакты
-
-- GitHub: [github.com/BarminGeorge](https://github.com/BarminGeorge)
-- Telegram: [@BarminGeorge](https://t.me/BarminGeorge)
-- Email: [yuzhakov.gosha@bk.ru](mailto:yuzhakov.gosha@bk.ru)
-
 ## О себе
 
 C# разработчик с 2+ годами опыта. Решаю бизнес-задачи через надёжный код, быстро адаптируюсь к новым стекам. Стремлюсь к созданию безопасных систем и постоянному росту в сложных проектах. Сейчас активно погружаюсь в Go и распределённые системы, чтобы расти дальше.
