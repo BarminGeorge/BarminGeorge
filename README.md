@@ -1,77 +1,60 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="George Barmin (@BarminGeorge) — AI agents · backend · distributed systems" width="100%">
+  <img src="assets/banner.svg" alt="Георгий Бармин, Backend .NET/C# Developer" width="100%">
 </div>
 
-### Привет 👋
+## Контакты
 
-Я Георгий — разработчик из Сингапура. Делаю бэкенд и инструменты для ИИ-агентов: пайплайны с ролями и skills, чаты в реальном времени, сервисы на Go и C#. Люблю, когда сложные вещи — распределённые системы, телеметрия и агентные workflow — разложены по полочкам и подтверждены тестами.
+- GitHub: [github.com/BarminGeorge](https://github.com/BarminGeorge)
+- Telegram: [@BarminGeorge](https://t.me/BarminGeorge)
+- Email: [yuzhakov.gosha@bk.ru](mailto:yuzhakov.gosha@bk.ru)
 
-- 🔭 Сейчас развиваю [OpenPipeline](https://github.com/BarminGeorge/OpenPipeline), [Shubcord](https://github.com/BarminGeorge/shubcord) и [MemPalace](https://github.com/BarminGeorge/MemPalace)
-- 💬 Пишу на **Go**, **C#**, **Python** и **TypeScript**
-- 🌏 Сингапур · открыт к интересным задачам и коллаборациям
+## О себе
 
-## 📊 GitHub в цифрах
+C# разработчик с 2+ годами опыта. Решаю бизнес-задачи через надёжный код, быстро адаптируюсь к новым стекам. Стремлюсь к созданию безопасных систем и постоянному росту в сложных проектах. Сейчас активно погружаюсь в Go и распределённые системы, чтобы расти дальше.
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/dashboard-light.svg">
-    <img src="assets/dashboard-light.svg" alt="Дашборд GitHub: контрибуции, коммиты, pull requests, ревью, любимые языки и карта активности за год">
-  </picture>
-</div>
+## Опыт работы
 
-## 🛠 Стек
+### Backend .NET/C# Developer, ExamLite
 
-**Языки**  
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+[examlite.ru](https://examlite.ru/) - B2C SaaS для подготовки к экзаменам (ОГЭ, ЕГЭ) в формате Duolingo. Сервис имеет 50 DAU.
 
-**Бэкенд и данные**  
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+Апрель 2026 - август 2026
 
-**Инфраструктура и наблюдаемость**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+- Реализовал универсальный OAuth-шлюз: адаптировал Яндекс (OAuth 2.0) и VK (OAuth 2.1+PKCE) к единому OIDC-стандарту через кастомный прокси-слой, что позволило использовать Zitadel как единый IdP без модификаций.
+- Использовал модульный монолит для поэтапного выделения микросервисов при масштабировании. Провёл оптимизацию асинхронных запросов и нагрузочное тестирование (симуляция 100 пользователей в k6): время ответа API p95 300 мс.
+- Применял Specification-Driven Development (SDD) для ускорения цикла разработки в условиях стартапа. Использовал TDD (Red-Green-Refactor) при написании бизнес-логики, что обеспечило покрытие кода тестами более 85% и баланс скорости и надёжности.
 
-## 🚀 Избранные проекты
+## Проекты
 
-| Проект | Что это | Стек |
-|:---|:---|:---|
-| **[OpenPipeline](https://github.com/BarminGeorge/OpenPipeline)** | Портативный пайплайн для ИИ-агентов: роли, skills, GitHub-метки как состояния, события как триггеры, PR guard и визуальная приёмка. Не привязан к стеку и харнессу. | `Bash` · `GitHub Actions` · `Mermaid` |
-| **[Shubcord](https://github.com/BarminGeorge/shubcord)** | Учебный чат в реальном времени: серверы, каналы, приглашения и сообщения без перезагрузки страницы. React SPA и ASP.NET Core API; PostgreSQL, RabbitMQ и outbox, запуск в Docker Compose и Minikube. | `C#` · `ASP.NET Core` · `SignalR` · `PostgreSQL` · `React` · `Kubernetes` |
-| **[ShuKnow](https://github.com/BarminGeorge/ShuKnow)** | ИИ-агент, который раскладывает файлы, заметки и картинки по папкам прямо из чата. Можно подключить свою LLM, есть редактор в браузере, S3-хранилище и метрики Prometheus/Grafana. Сайт: [shuknow.feytox.ru](https://shuknow.feytox.ru/). | `C#` · `SignalR` · `React` · `LLM APIs` · `Prometheus` |
-| **[FiitGuesser](https://github.com/BarminGeorge/FiitGuesser)** | Многопользовательская веб-игра: угадай ответ по фотографии. Два режима, комнаты, быстрые матчи и живая статистика после каждого раунда. Сайт: [fiitguesser.ru](https://fiitguesser.ru/). | `C#` · `ASP.NET Core` · `SignalR` · `PostgreSQL` · `React` |
-| **[MemPalace](https://github.com/BarminGeorge/MemPalace)** | Тренажёр памяти: Go + PostgreSQL 16 + SPA на ванильном JS. Слоистая архитектура `api → service → domain`, TDD, Docker и Kubernetes. | `Go` · `PostgreSQL` · `JavaScript` · `Docker` · `Kubernetes` |
-| **[ShuSlots](https://github.com/BarminGeorge/ShuSlots)** | Todo-лист с игровым автоматом: следующую задачу выбирает «прокрутка барабана». Есть режимы взвешивания по дедлайну и важности, джекпот и архив выполненных задач. | `C#` · `JavaScript` · `CSS` · `Docker` |
+### ShuKnow
 
-## 📚 Ещё в публичных репозиториях
+[github.com/BarminGeorge/ShuKnow](https://github.com/BarminGeorge/ShuKnow)
 
-- **[DistributedSystems](https://github.com/BarminGeorge/DistributedSystems)** — база знаний по распределённым системам: время и порядок событий, модели отказов, консенсус, согласованность, репликация и шардирование.
-- **[pygit](https://github.com/BarminGeorge/pygit)** — учебная система контроля версий `gb` на Python (`init`, `add`, …).
-- **[Diving-Simulator](https://github.com/BarminGeorge/Diving-Simulator)** — игра на Unity про прыжки в воду.
-- **[ML_Kegla](https://github.com/BarminGeorge/ML_Kegla)** и **[ML_Audio_Kegla](https://github.com/BarminGeorge/ML_Audio_Kegla)** — учебные ML-ноутбуки.
-- Соавтор **[fiit-summaries](https://github.com/feytox/fiit-summaries)** — конспекты для экзаменов ФИИТ (14 ⭐, [fiit.feytox.ru](https://fiit.feytox.ru/)).
+Backend .NET/C# Developer, февраль 2026 - апрель 2026
 
-## 🤝 Связаться
+AI-агент для автоматической сортировки заметок. Полный цикл от гипотезы до MVP с валидацией бизнес-метрик.
 
-Открыт к интересным проектам и коллаборациям — пишите в [GitHub](https://github.com/BarminGeorge) или открывайте issue в любом из репозиториев. Если проект пригодился, поставьте ⭐ — это лучший способ сказать спасибо.
+- Настроил CI/CD (GitHub Actions + Docker, Docker Compose): автоматическая сборка, прогон тестов, публикация образов в GitHub Container Registry (GHCR), подключение к серверу по SSH и деплой.
+- Реализовал событийно-ориентированную систему сбора метрик с использованием Prometheus и Grafana: определил бизнес-события (сохранение контента, точность обработки AI, Retention), реализовал дедупликацию через Redis для корректного подсчёта повторных действий.
+- Работал со слоем инструментов (Tool Calling) для AI-агента, реализовав логику семантической сортировки файлов в облачном хранилище. Это позволило агенту автономно поддерживать иерархию каталогов; точность сортировки около 88% по всей выборке.
+- Собрал инфраструктуру проекта: Docker Compose (API, Redis, PostgreSQL, Nginx), настроил reverse-proxy с терминацией SSL и проксированием запросов к бэкенду и статике фронтенда.
+- Активно участвовал в командной разработке: проводил код-ревью коллегам, участвовал в митингах и декомпозиции задач.
 
-<div align="center">
-  <a href="https://github.com/BarminGeorge"><img src="https://img.shields.io/badge/GitHub-BarminGeorge-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: BarminGeorge"></a>
-</div>
+## Образование
 
-<div align="center">
-  <sub>Баннер и дашборд собираются скриптом <code>scripts/generate_assets.py</code> и обновляются каждый день через GitHub Actions.</sub>
-</div>
+### Уральский федеральный университет (УрФУ)
+
+Фундаментальная информатика и информационные технологии, 2024 - 2028. Средний балл: 88/100.
+
+- Достижения: дважды финалист студенческой олимпиады «Изумруд.Студент» по математике и информатике.
+- Ключевые курсы: алгоритмы и структуры данных, архитектура компьютерных систем, компьютерная безопасность, сети и интернет-протоколы, разработка продуктов, веб-разработка, базы данных.
+
+## Навыки
+
+- Языки программирования: C#, Python
+- Фреймворки и библиотеки: ASP.NET Core, EF Core, SignalR, Ardalis.Result, FluentValidation, Mapster
+- Хранение данных: PostgreSQL, Redis, S3
+- DevOps и инфраструктура: Docker, Docker Compose, Git, GitHub Actions, CI/CD, Nginx, Caddy
+- Мониторинг и наблюдаемость: Prometheus, Grafana, Loki
+- Тестирование: NUnit, FakeItEasy, Testcontainers, WebApplicationFactory, k6
+- Soft skills: межличностная коммуникация, публичные выступления, дисциплина, самоорганизация, активное слушание, английский язык (B2)
